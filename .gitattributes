@@ -1,0 +1,15 @@
+# 本工程对编码/行尾敏感：
+#   .cpp/.h 必须 UTF-8 BOM，.rc 必须 UTF-16 LE BOM + CRLF
+# 全部按二进制存储，禁止 git 做换行转换，保证 clone 出来字节不变。
+* -text
+
+# 明确这些类型也按二进制（上面的 * -text 已覆盖，写出来仅为可读性）
+*.cpp -text
+*.h -text
+*.rc -text
+*.vcxproj -text
+*.filters -text
+*.png binary
+*.ico binary
+*.svg -text
+*.txt -text

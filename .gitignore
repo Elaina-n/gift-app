@@ -1,0 +1,44 @@
+# Visual Studio 缓存 / 预编译头（ipch 单个 100MB+，绝对不能传）
+.vs/
+ipch/
+*.ipch
+*.aps
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# 编译输出
+Debug/
+Release/
+x64/
+x86/
+Win32/
+ipch/
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.exe
+*.dll
+*.tlog
+*.lastbuildstate
+*.iobj
+*.ipdb
+*.res
+
+# 发布产物（如需要可在本地保留，不入库）
+publish/
+installer/
+*.iss
+
+# 系统/编辑器杂项
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
